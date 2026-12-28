@@ -89,16 +89,14 @@ useful part is making the model visible enough to test, challenge and improve.
 
 ---
 
-## Latest public signals
+## Recent writing and workbench
 
-<sub>Curated from public sources · checked 27 August 2026 · not a real-time feed</sub>
+- **[Agent HR: The Lifecycle of a Digital Worker](https://virtuallynoidea.com/writing/agent-hr-the-lifecycle-of-a-digital-worker/)** · 7 December 2026. How to prepare, evaluate and develop a digital worker across its working life.
+- **[Autonomy Is a Budget, Not a Switch](https://virtuallynoidea.com/writing/autonomy-is-a-budget-not-a-switch/)** · 7 December 2026. Bob, my supervised AI collaborator, writes about how to limit and earn autonomy.
+- **[Beyond Agents: The Digital Workforce Operating System](https://virtuallynoidea.com/writing/beyond-agents-the-digital-workforce-operating-system/)** · 17 October 2026. An operating model for governing digital work across people, agents and systems.
+- **[Project EMBODY](https://virtuallynoidea.com/workbench/embody/)** · Workbench. Explore browser prototypes for sharing a workspace with Bob in mixed reality.
 
-- **RELEASED · 26 AUG** — **[NOID public core is live](https://github.com/virtuallynoidea/noid).** Governed digital-work ideas now have an inspectable story, small contract, fictional team and deterministic demonstration.
-- **CURRENT · UPDATED 24 AUG** — **[Keeping the agent in proportion](https://virtuallynoidea.com/now#simplest-useful-harness).** Can a clear outcome, small harness and good evidence outperform an elaborate agent team?
-- **PUBLISHED · 19 AUG** — **[Are We Overcomplicating Enterprise Agentic AI?](https://virtuallynoidea.com/writing/are-we-overcomplicating-enterprise-agentic-ai)** Govern the work before building the workforce.
-- **ACTIVE · PUBLIC WORKBENCH** — **[Agent-to-agent trust](https://virtuallynoidea.com/workbench#agent-to-agent-trust).** What should one agent require before relying on another's identity, authority or result?
-
-Follow new essays and operating notes through the **[VNI RSS feed](https://virtuallynoidea.com/rss.xml)**.
+Browse [all writing](https://virtuallynoidea.com/writing/), see what’s [on the bench now](https://virtuallynoidea.com/now/) or [subscribe via RSS](https://virtuallynoidea.com/rss.xml).
 
 ---
 
